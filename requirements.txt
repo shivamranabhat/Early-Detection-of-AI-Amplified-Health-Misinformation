@@ -1,0 +1,31 @@
+# Core data handling
+pandas>=1.5.0          # loading, merging, and manipulating all CSV/Excel files
+numpy>=1.23.0          # numerical operations
+openpyxl>=3.1.0        # reading .xlsx Excel files from CoAID
+requests>=2.28.0       # (kept as fallback, not used in current version)
+
+# NLP - Text Preprocessing
+nltk>=3.8.0            # stopword removal, tokenisation, WordNetLemmatizer
+spacy>=3.5.0           # lemmatisation and POS-aware token filtering
+# After installing spacy run: python -m spacy download en_core_web_sm
+
+# Sentiment Analysis
+# VADER is built into nltk - no separate install needed
+
+# Machine Learning
+scikit-learn>=1.2.0    # Logistic Regression, Random Forest, TF-IDF, cross-validation
+imbalanced-learn>=0.10.0  # SMOTE for handling class imbalance
+
+# Explainability
+shap>=0.42.0           # SHAP global feature importance plots
+lime>=0.2.0            # LIME local per-instance explanations
+
+# Visualisation
+matplotlib>=3.7.0      # all static charts and plots
+seaborn>=0.12.0        # styled statistical charts
+plotly>=5.14.0         # interactive HTML dashboards
+wordcloud>=1.9.0       # word cloud charts in EDA
+
+# Deep Learning (optional - only needed for BERT and RoBERTa in step 3)
+# Install separately:
+# pip install torch transformers tqdm
